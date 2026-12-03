@@ -31,12 +31,20 @@ test.describe("[Playground] Horizon (Listen)", () => {
       const tab = page.getByText(variant.label).first();
       await tab.click({ force: true }).catch(() => tab.click());
       await expect(
-        page.getByRole("button", { name: /RECORD|TRANSCRIBE A SAMPLE|UPLOAD A FILE/i }).first(),
+        page
+          .getByRole("button", { name: /Record|RECORD|TRANSCRIBE A SAMPLE|UPLOAD A FILE|Sample/i })
+          .first(),
       ).toBeVisible({ timeout: 60_000 });
     });
   }
 
   test("english language control is visible", async ({ page }) => {
-    await expect(page.getByText(/^English$/i).first()).toBeVisible({ timeout: 30_000 });
+    const workspace = page.locator("main").first();
+    await expect(
+      workspace
+        .getByRole("button", { name: /English/i })
+        .or(workspace.getByText(/Indian English|English/i))
+        .first(),
+    ).toBeVisible({ timeout: 60_000 });
   });
 });

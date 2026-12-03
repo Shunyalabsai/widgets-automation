@@ -29,7 +29,7 @@ test.describe("[Site] Homepage live demos", () => {
     await site.waitForHomeDemoReady(panel, "translate");
   });
 
-  test("Resonance tab opens voice agent entry", async ({ page }) => {
+  test("Voice agent tab shows Resonance overview", async ({ page }) => {
     test.setTimeout(process.env.CI ? 240_000 : 180_000);
     const site = new ShunyaSitePage(page);
     const panel = await site.openAskItSomethingTabWithRetry(site.homeDemoTabs().resonance);

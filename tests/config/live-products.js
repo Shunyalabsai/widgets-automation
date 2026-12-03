@@ -17,11 +17,12 @@ const PLAYGROUND_VOICE = {
   resonance: { segment: "resonance", title: /Resonance|voice agent/i },
 };
 
+/** Homepage “Ask it something” primary tabs (prod Dec 2025+). */
 const HOME_DEMO_TABS = {
-  listen: /Listen.*Horizon/i,
-  speak: /Speak.*Radiance/i,
-  translate: /Translate.*Parallax/i,
-  resonance: /^Resonance\b/i,
+  listen: /^Listen$/i,
+  speak: /^Speak$/i,
+  translate: /^Translate$/i,
+  resonance: /^Voice agent$/i,
 };
 
 const STATIC_TRANSCRIPTS = ["speech-to-text-en.json"];

@@ -15,7 +15,7 @@ class PlaygroundPage {
     await this.page.goto(this.playgroundPath("listen"), { waitUntil: "domcontentloaded" });
     await this.page.waitForURL(/\/playground\/listen/, { timeout: 60_000 });
     await this.mainWorkspace()
-      .getByRole("button", { name: /RECORD|TRANSCRIBE A SAMPLE|UPLOAD A FILE/i })
+      .getByRole("button", { name: /Record|RECORD|TRANSCRIBE A SAMPLE|UPLOAD A FILE|Sample/i })
       .first()
       .waitFor({ state: "visible", timeout: 60_000 });
   }

@@ -16,24 +16,38 @@ class ShunyaSitePage {
     return process.env.CI ? 150_000 : 90_000;
   }
 
+  homeDemoHeading() {
+    return this.page.getByRole("heading", { name: /Ask it something\.?/i });
+  }
+
   async openHome() {
     await gotoSite(this.page, this.env.siteUrl);
-    await this.page.getByRole("heading", { name: /Ask it something/i }).waitFor({ timeout: 60_000 });
+    const demoTimeout = process.env.CI ? 120_000 : 90_000;
+    await this.homeDemoHeading().waitFor({ state: "visible", timeout: demoTimeout });
     await this.page
       .evaluate(() => {
         document.querySelector("#sl-hero")?.classList.remove("opening");
+        const ask = document.querySelector("[aria-label='Ask it something'], #sl-demo-hub");
+        ask?.scrollIntoView?.({ block: "center" });
       })
       .catch(() => {});
+    await expect(this.demoRegion()).toBeVisible({ timeout: 30_000 });
   }
 
   demoRegion() {
-    return this.page.getByRole("region", { name: /Ask it something/i });
+    const byAria = this.page.getByRole("region", { name: /Ask it something\.?/i });
+    const byDemoLabel = this.page.getByRole("region", { name: /^demo$/i });
+    const byHeading = this.page.locator('[role="region"]').filter({
+      has: this.homeDemoHeading(),
+    });
+    return byAria.or(byDemoLabel).or(byHeading).first();
   }
 
   async openAskItSomethingTab(namePattern) {
     const region = this.demoRegion();
     const tab = region.getByRole("tab", { name: namePattern });
-    await tab.waitFor({ state: "visible", timeout: 60_000 });
+    const tabTimeout = process.env.CI ? 120_000 : 60_000;
+    await tab.waitFor({ state: "visible", timeout: tabTimeout });
     await tab.scrollIntoViewIfNeeded();
     for (let attempt = 0; attempt < 5; attempt++) {
       await tab.click({ force: true });
@@ -80,9 +94,15 @@ class ShunyaSitePage {
   }
 
   listenDemoControls(panel) {
-    return panel.getByRole("button", {
-      name: /RECORD|TRY A SAMPLE|TRANSCRIBE A SAMPLE|UPLOAD A FILE/i,
-    });
+    return panel
+      .getByRole("button", {
+        name: /Record|RECORD|TRY A SAMPLE|TRANSCRIBE A SAMPLE|UPLOAD A FILE/i,
+      })
+      .or(
+        panel.getByRole("tab", {
+          name: /Record live|Sample Clips|Upload File/i,
+        }),
+      );
   }
 
   async panelHasVisibleInput(panel) {
@@ -121,7 +141,7 @@ class ShunyaSitePage {
           return;
         } catch {
           await panel
-            .getByText(/RECORD|TRY A SAMPLE|TRANSCRIBE A SAMPLE|UPLOAD A FILE/i)
+            .getByText(/Record live|Sample Clips|Upload File|RECORD|TRY A SAMPLE/i)
             .first()
             .waitFor({ state: "visible", timeout: 45_000 });
         }
@@ -142,16 +162,10 @@ class ShunyaSitePage {
         await this.waitForPanelInteractiveInput(panel, 45_000).catch(() => {});
         return;
       case "resonance":
-        await expect(panel).toContainText(/Resonance|voice agent|Talk to Meera/i, { timeout });
-        await panel
-          .getByRole("button", { name: /Talk to Meera/i })
-          .first()
-          .waitFor({ state: "visible", timeout: 45_000 });
-        await panel
-          .getByPlaceholder(/enter your number|phone/i)
-          .or(panel.locator("input[type='tel'], input[inputmode='tel']").first())
-          .first()
-          .waitFor({ state: "visible", timeout: 45_000 });
+        await expect(panel.getByRole("heading", { name: /^Resonance$/i })).toBeVisible({ timeout });
+        await expect(panel.getByText(/How a call works|470 ms from hearing to speaking/i).first()).toBeVisible({
+          timeout: 25_000,
+        });
         return;
       default:
         throw new Error(`Unknown home demo kind: ${kind}`);
