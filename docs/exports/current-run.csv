@@ -1,86 +1,54 @@
 id,module,status,durationMs,title,file,failureLabel,failureReason,failureSummary,error
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,2004,"site/contact-form.spec.js > [Site] Contact form (/contact) > shows fields, terms, and submit",site/contact-form.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1395,site/contact-form.spec.js > [Site] Contact form (/contact) > validates required fields on submit,site/contact-form.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1264,site/contact-form.spec.js > [Site] Contact form (/contact) > accepts filled input without browser submit (reCAPTCHA; mail E2E is API-only),site/contact-form.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,failed,182359,site/home-demos.spec.js > [Site] Homepage live demos > Listen (Horizon) tab is interactive,site/home-demos.spec.js,UI check timed out,Page or widget loaded too slowly for the automated check.,The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.,"TimeoutError: locator.waitFor: Timeout 60000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Listen.*Horizon/i }) to be visible[22m
-"
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,failed,182540,site/home-demos.spec.js > [Site] Homepage live demos > Speak (Radiance) tab is interactive,site/home-demos.spec.js,UI check timed out,Page or widget loaded too slowly for the automated check.,The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.,"TimeoutError: locator.waitFor: Timeout 60000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Speak.*Radiance/i }) to be visible[22m
-"
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,failed,183294,site/home-demos.spec.js > [Site] Homepage live demos > Translate (Parallax) tab is interactive,site/home-demos.spec.js,UI check timed out,Page or widget loaded too slowly for the automated check.,The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.,"TimeoutError: locator.waitFor: Timeout 60000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Translate.*Parallax/i }) to be visible[22m
-"
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,failed,182407,site/home-demos.spec.js > [Site] Homepage live demos > Resonance tab opens voice agent entry,site/home-demos.spec.js,UI check timed out,Page or widget loaded too slowly for the automated check.,The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.,"TimeoutError: locator.waitFor: Timeout 60000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /^Resonance\b/i }) to be visible[22m
-"
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,failed,16040,site/navigation.spec.js > [Site] Production www navigation > homepage loads with primary hero and demo section,site/navigation.spec.js,UI check timed out,Page or widget loaded too slowly for the automated check.,The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.,"Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
-
-Locator: getByRole('heading', { name: /Information Paradox/i })
-Expected: visible
-Timeout: 15000ms
-Error: element(s) not found
-
-Call log:
-[2m  - Expect ""toBeVisible"" with timeout 15000ms[22m
-[2m  - waiting for getByRole('heading', { name: /Information Paradox/i })[22m
-"
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1632,site/navigation.spec.js > [Site] Production www navigation > docs and playground entry pages load,site/navigation.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1398,site/pages-smoke.spec.js > [Site] Key public pages > loads /,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,844,site/pages-smoke.spec.js > [Site] Key public pages > loads /docs,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,833,site/pages-smoke.spec.js > [Site] Key public pages > loads /about,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1701,site/pages-smoke.spec.js > [Site] Key public pages > loads /pricing,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,761,site/pages-smoke.spec.js > [Site] Key public pages > loads /contact,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1108,site/pages-smoke.spec.js > [Site] Key public pages > loads /playground,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,2791,site/pages-smoke.spec.js > [Site] Key public pages > loads /blog,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1894,site/pages-smoke.spec.js > [Site] Key public pages > loads /benchmarks-nf1g,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1885,site/pages-smoke.spec.js > [Site] Key public pages > loads /platform-t1g6,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1944,site/pages-smoke.spec.js > [Site] Key public pages > loads /speech-to-text-51m4,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1883,site/pages-smoke.spec.js > [Site] Key public pages > loads /text-to-speech-j016,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1887,site/pages-smoke.spec.js > [Site] Key public pages > loads /horizon-1e9y,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1839,site/pages-smoke.spec.js > [Site] Key public pages > loads /radiance-w3x3,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1890,site/pages-smoke.spec.js > [Site] Key public pages > loads /real-time-translation-cx2x,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1907,site/pages-smoke.spec.js > [Site] Key public pages > loads /resonance-27wg,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,730,site/pages-smoke.spec.js > [Site] Key public pages > loads /privacy-policy,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1574,site/pages-smoke.spec.js > [Site] Key public pages > loads /terms-conditions,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1877,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/e-commerce-a75v,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1814,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/contact-centers-yjj0,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,3471,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/bfsi-wwe3,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1856,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/healthcare-1har,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1915,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/telecom-v7de,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,1885,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/enterprise-1ez1,site/pages-smoke.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,2301,playground/auth-gate.spec.js > [Playground] Auth gate > signed-in user reaches playground console,playground/auth-gate.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,6488,playground/contact-feedback.spec.js > [Playground] Contact feedback > signed-in user can submit feedback to console API,playground/contact-feedback.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,5683,playground/horizon.spec.js > [Playground] Horizon (Listen) > indic variant is selectable,playground/horizon.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,2181,playground/horizon.spec.js > [Playground] Horizon (Listen) > codeswitch variant is selectable,playground/horizon.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,2197,playground/horizon.spec.js > [Playground] Horizon (Listen) > medical variant is selectable,playground/horizon.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,2273,playground/horizon.spec.js > [Playground] Horizon (Listen) > oriental variant is selectable,playground/horizon.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,2272,playground/horizon.spec.js > [Playground] Horizon (Listen) > universal variant is selectable,playground/horizon.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,failed,32263,playground/horizon.spec.js > [Playground] Horizon (Listen) > english language control is visible,playground/horizon.spec.js,UI check timed out,Page or widget loaded too slowly for the automated check.,The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.,"Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
-
-Locator: getByText(/^English$/i).first()
-Expected: visible
-Timeout: 30000ms
-Error: element(s) not found
-
-Call log:
-[2m  - Expect ""toBeVisible"" with timeout 30000ms[22m
-[2m  - waiting for getByText(/^English$/i).first()[22m
-"
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,3659,playground/voice-products.spec.js > [Playground] Voice products > Speak (Radiance) workspace loads,playground/voice-products.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,3426,playground/voice-products.spec.js > [Playground] Voice products > Translate (Parallax) workspace loads,playground/voice-products.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,5993,playground/voice-products.spec.js > [Playground] Voice products > Voice agents (Resonance) route loads,playground/voice-products.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Unknown,passed,3657,playground/voice-products.spec.js > [Playground] Voice products > API keys account page loads,playground/voice-products.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),passed,7615,api/contact-mail.api.spec.js > [API] Contact form mail delivery > send-mail accepts automation bypass (once per 24h),api/contact-mail.api.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),skipped,5,api/resonance-daily.api.spec.js > [API] Resonance daily demo callback > morning run initiates demo callback (once per 24h),api/resonance-daily.api.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),passed,521,api/vak-be.api.spec.js > [API] VAK backend > token endpoint issues browser session,api/vak-be.api.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),passed,1363,api/vak-be.api.spec.js > [API] VAK backend > translate endpoint returns hindi to english text,api/vak-be.api.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),passed,634,api/vak-be.api.spec.js > [API] VAK backend > translate endpoint supports bengali source,api/vak-be.api.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),passed,3120,api/vak-be.api.spec.js > [API] VAK backend > stt endpoint transcribes uploaded english audio,api/vak-be.api.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),passed,1264,api/vak-be.api.spec.js > [API] VAK backend > tts endpoint returns audio for hindi voice,api/vak-be.api.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),passed,1217,api/vak-be.api.spec.js > [API] VAK backend > tts endpoint supports english voice selection,api/vak-be.api.spec.js,,,,
-31e07202-0424-4eab-9a75-29afe09b4fd0,Backend API (playground routes),passed,2062,api/vak-be.api.spec.js > [API] VAK backend > tts endpoint returns audio for translated output,api/vak-be.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1634,"site/contact-form.spec.js > [Site] Contact form (/contact) > shows fields, terms, and submit",site/contact-form.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,483,site/contact-form.spec.js > [Site] Contact form (/contact) > validates required fields on submit,site/contact-form.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,458,site/contact-form.spec.js > [Site] Contact form (/contact) > accepts filled input without browser submit (reCAPTCHA; mail E2E is API-only),site/contact-form.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1238,site/home-demos.spec.js > [Site] Homepage live demos > Listen (Horizon) tab is interactive,site/home-demos.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1575,site/home-demos.spec.js > [Site] Homepage live demos > Speak (Radiance) tab is interactive,site/home-demos.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1600,site/home-demos.spec.js > [Site] Homepage live demos > Translate (Parallax) tab is interactive,site/home-demos.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1217,site/home-demos.spec.js > [Site] Homepage live demos > Voice agent tab shows Resonance overview,site/home-demos.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,580,site/navigation.spec.js > [Site] Production www navigation > homepage loads with primary hero and demo section,site/navigation.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,543,site/navigation.spec.js > [Site] Production www navigation > docs and playground entry pages load,site/navigation.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,620,site/pages-smoke.spec.js > [Site] Key public pages > loads /,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,370,site/pages-smoke.spec.js > [Site] Key public pages > loads /docs,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,324,site/pages-smoke.spec.js > [Site] Key public pages > loads /about,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,560,site/pages-smoke.spec.js > [Site] Key public pages > loads /pricing,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,355,site/pages-smoke.spec.js > [Site] Key public pages > loads /contact,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,442,site/pages-smoke.spec.js > [Site] Key public pages > loads /playground,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1903,site/pages-smoke.spec.js > [Site] Key public pages > loads /blog,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,352,site/pages-smoke.spec.js > [Site] Key public pages > loads /benchmarks-nf1g,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,484,site/pages-smoke.spec.js > [Site] Key public pages > loads /platform-t1g6,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,591,site/pages-smoke.spec.js > [Site] Key public pages > loads /speech-to-text-51m4,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,621,site/pages-smoke.spec.js > [Site] Key public pages > loads /text-to-speech-j016,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,404,site/pages-smoke.spec.js > [Site] Key public pages > loads /horizon-1e9y,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,452,site/pages-smoke.spec.js > [Site] Key public pages > loads /radiance-w3x3,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,401,site/pages-smoke.spec.js > [Site] Key public pages > loads /real-time-translation-cx2x,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,557,site/pages-smoke.spec.js > [Site] Key public pages > loads /resonance-27wg,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,354,site/pages-smoke.spec.js > [Site] Key public pages > loads /privacy-policy,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,539,site/pages-smoke.spec.js > [Site] Key public pages > loads /terms-conditions,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,565,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/e-commerce-a75v,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,385,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/contact-centers-yjj0,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,421,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/bfsi-wwe3,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,394,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/healthcare-1har,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,657,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/telecom-v7de,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,577,site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/enterprise-1ez1,site/pages-smoke.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1586,playground/auth-gate.spec.js > [Playground] Auth gate > signed-in user reaches playground console,playground/auth-gate.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,2383,playground/contact-feedback.spec.js > [Playground] Contact feedback > signed-in user can submit feedback to console API,playground/contact-feedback.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1781,playground/horizon.spec.js > [Playground] Horizon (Listen) > indic variant is selectable,playground/horizon.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1871,playground/horizon.spec.js > [Playground] Horizon (Listen) > codeswitch variant is selectable,playground/horizon.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,2000,playground/horizon.spec.js > [Playground] Horizon (Listen) > medical variant is selectable,playground/horizon.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1816,playground/horizon.spec.js > [Playground] Horizon (Listen) > oriental variant is selectable,playground/horizon.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1770,playground/horizon.spec.js > [Playground] Horizon (Listen) > universal variant is selectable,playground/horizon.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1654,playground/horizon.spec.js > [Playground] Horizon (Listen) > english language control is visible,playground/horizon.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1714,playground/voice-products.spec.js > [Playground] Voice products > Speak (Radiance) workspace loads,playground/voice-products.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1777,playground/voice-products.spec.js > [Playground] Voice products > Translate (Parallax) workspace loads,playground/voice-products.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,3567,playground/voice-products.spec.js > [Playground] Voice products > Voice agents (Resonance) route loads,playground/voice-products.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Unknown,passed,1703,playground/voice-products.spec.js > [Playground] Voice products > API keys account page loads,playground/voice-products.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),skipped,17,api/contact-mail.api.spec.js > [API] Contact form mail delivery > send-mail accepts automation bypass (once per 24h),api/contact-mail.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),skipped,2,api/resonance-daily.api.spec.js > [API] Resonance daily demo callback > morning run initiates demo callback (once per 24h),api/resonance-daily.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),passed,319,api/vak-be.api.spec.js > [API] VAK backend > token endpoint issues browser session,api/vak-be.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),passed,1072,api/vak-be.api.spec.js > [API] VAK backend > translate endpoint returns hindi to english text,api/vak-be.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),passed,1023,api/vak-be.api.spec.js > [API] VAK backend > translate endpoint supports bengali source,api/vak-be.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),passed,2694,api/vak-be.api.spec.js > [API] VAK backend > stt endpoint transcribes uploaded english audio,api/vak-be.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),passed,659,api/vak-be.api.spec.js > [API] VAK backend > tts endpoint returns audio for hindi voice,api/vak-be.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),passed,286,api/vak-be.api.spec.js > [API] VAK backend > tts endpoint supports english voice selection,api/vak-be.api.spec.js,,,,
+5fcbc398-60fb-414b-96b3-cee9eb07347b,Backend API (playground routes),passed,1400,api/vak-be.api.spec.js > [API] VAK backend > tts endpoint returns audio for translated output,api/vak-be.api.spec.js,,,,

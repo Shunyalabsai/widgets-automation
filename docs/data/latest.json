@@ -1,130 +1,41 @@
 {
-  "id": "31e07202-0424-4eab-9a75-29afe09b4fd0",
-  "startedAt": "2026-12-02T23:31:44.221Z",
-  "durationMs": 882816,
+  "id": "5fcbc398-60fb-414b-96b3-cee9eb07347b",
+  "startedAt": "2026-12-03T06:38:16.860Z",
+  "durationMs": 52750,
   "environment": "prod",
   "summary": {
     "total": 53,
-    "passed": 46,
-    "failed": 6,
-    "skipped": 1,
+    "passed": 51,
+    "failed": 0,
+    "skipped": 2,
     "timedOut": 0
   },
-  "passRate": 88,
-  "displayTimestamp": "Dec 2, 2026, 11:31:44 PM",
-  "displayDate": "Wednesday, December 2, 2026",
-  "displayTime": "11:31:44 PM",
+  "passRate": 100,
+  "displayTimestamp": "Dec 3, 2026, 12:08:16 PM",
+  "displayDate": "Thursday, December 3, 2026",
+  "displayTime": "12:08:16 PM",
   "modules": {
     "unknown": {
       "total": 44,
-      "passed": 38,
-      "failed": 6,
+      "passed": 44,
+      "failed": 0,
       "skipped": 0,
       "timedOut": 0
     },
     "api": {
       "total": 9,
-      "passed": 8,
+      "passed": 7,
       "failed": 0,
-      "skipped": 1,
+      "skipped": 2,
       "timedOut": 0
     }
   },
-  "failureSummary": {
-    "headline": "6 failed test cases",
-    "plainEnglish": "Each failed test case has one clear reason below — share this with the team to explain what happened.",
-    "failures": [
-      {
-        "testName": "Listen (Horizon) tab is interactive",
-        "title": "site/home-demos.spec.js > [Site] Homepage live demos > Listen (Horizon) tab is interactive",
-        "moduleLabel": "Unknown",
-        "status": "failed",
-        "testLayer": "ui",
-        "error": "TimeoutError: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Listen.*Horizon/i }) to be visible\u001b[22m\n",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      {
-        "testName": "Speak (Radiance) tab is interactive",
-        "title": "site/home-demos.spec.js > [Site] Homepage live demos > Speak (Radiance) tab is interactive",
-        "moduleLabel": "Unknown",
-        "status": "failed",
-        "testLayer": "ui",
-        "error": "TimeoutError: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Speak.*Radiance/i }) to be visible\u001b[22m\n",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      {
-        "testName": "Translate (Parallax) tab is interactive",
-        "title": "site/home-demos.spec.js > [Site] Homepage live demos > Translate (Parallax) tab is interactive",
-        "moduleLabel": "Unknown",
-        "status": "failed",
-        "testLayer": "ui",
-        "error": "TimeoutError: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Translate.*Parallax/i }) to be visible\u001b[22m\n",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      {
-        "testName": "Resonance tab opens voice agent entry",
-        "title": "site/home-demos.spec.js > [Site] Homepage live demos > Resonance tab opens voice agent entry",
-        "moduleLabel": "Unknown",
-        "status": "failed",
-        "testLayer": "ui",
-        "error": "TimeoutError: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /^Resonance\\b/i }) to be visible\u001b[22m\n",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      {
-        "testName": "homepage loads with primary hero and demo section",
-        "title": "site/navigation.spec.js > [Site] Production www navigation > homepage loads with primary hero and demo section",
-        "moduleLabel": "Unknown",
-        "status": "failed",
-        "testLayer": "ui",
-        "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: /Information Paradox/i })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: /Information Paradox/i })\u001b[22m\n",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      {
-        "testName": "english language control is visible",
-        "title": "playground/horizon.spec.js > [Playground] Horizon (Listen) > english language control is visible",
-        "moduleLabel": "Unknown",
-        "status": "failed",
-        "testLayer": "ui",
-        "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/^English$/i).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/^English$/i).first()\u001b[22m\n",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      }
-    ]
-  },
+  "failureSummary": null,
   "tests": [
     {
       "title": "site/contact-form.spec.js > [Site] Contact form (/contact) > shows fields, terms, and submit",
       "status": "passed",
-      "durationMs": 2004,
+      "durationMs": 1634,
       "file": "site/contact-form.spec.js",
       "attachments": [],
       "error": "",
@@ -135,7 +46,7 @@
     {
       "title": "site/contact-form.spec.js > [Site] Contact form (/contact) > validates required fields on submit",
       "status": "passed",
-      "durationMs": 1395,
+      "durationMs": 483,
       "file": "site/contact-form.spec.js",
       "attachments": [],
       "error": "",
@@ -146,7 +57,7 @@
     {
       "title": "site/contact-form.spec.js > [Site] Contact form (/contact) > accepts filled input without browser submit (reCAPTCHA; mail E2E is API-only)",
       "status": "passed",
-      "durationMs": 1264,
+      "durationMs": 458,
       "file": "site/contact-form.spec.js",
       "attachments": [],
       "error": "",
@@ -156,108 +67,63 @@
     },
     {
       "title": "site/home-demos.spec.js > [Site] Homepage live demos > Listen (Horizon) tab is interactive",
-      "status": "failed",
-      "durationMs": 182359,
+      "status": "passed",
+      "durationMs": 1238,
       "file": "site/home-demos.spec.js",
       "attachments": [],
-      "error": "TimeoutError: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Listen.*Horizon/i }) to be visible\u001b[22m\n",
+      "error": "",
       "module": "unknown",
       "moduleLabel": "Unknown",
-      "testLayer": "ui",
-      "failureAnalysis": {
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      "failureReason": "Page or widget loaded too slowly for the automated check."
+      "testLayer": "ui"
     },
     {
       "title": "site/home-demos.spec.js > [Site] Homepage live demos > Speak (Radiance) tab is interactive",
-      "status": "failed",
-      "durationMs": 182540,
+      "status": "passed",
+      "durationMs": 1575,
       "file": "site/home-demos.spec.js",
       "attachments": [],
-      "error": "TimeoutError: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Speak.*Radiance/i }) to be visible\u001b[22m\n",
+      "error": "",
       "module": "unknown",
       "moduleLabel": "Unknown",
-      "testLayer": "ui",
-      "failureAnalysis": {
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      "failureReason": "Page or widget loaded too slowly for the automated check."
+      "testLayer": "ui"
     },
     {
       "title": "site/home-demos.spec.js > [Site] Homepage live demos > Translate (Parallax) tab is interactive",
-      "status": "failed",
-      "durationMs": 183294,
+      "status": "passed",
+      "durationMs": 1600,
       "file": "site/home-demos.spec.js",
       "attachments": [],
-      "error": "TimeoutError: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /Translate.*Parallax/i }) to be visible\u001b[22m\n",
+      "error": "",
       "module": "unknown",
       "moduleLabel": "Unknown",
-      "testLayer": "ui",
-      "failureAnalysis": {
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      "failureReason": "Page or widget loaded too slowly for the automated check."
+      "testLayer": "ui"
     },
     {
-      "title": "site/home-demos.spec.js > [Site] Homepage live demos > Resonance tab opens voice agent entry",
-      "status": "failed",
-      "durationMs": 182407,
+      "title": "site/home-demos.spec.js > [Site] Homepage live demos > Voice agent tab shows Resonance overview",
+      "status": "passed",
+      "durationMs": 1217,
       "file": "site/home-demos.spec.js",
       "attachments": [],
-      "error": "TimeoutError: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: /Ask it something/i }).getByRole('tab', { name: /^Resonance\\b/i }) to be visible\u001b[22m\n",
+      "error": "",
       "module": "unknown",
       "moduleLabel": "Unknown",
-      "testLayer": "ui",
-      "failureAnalysis": {
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      "failureReason": "Page or widget loaded too slowly for the automated check."
+      "testLayer": "ui"
     },
     {
       "title": "site/navigation.spec.js > [Site] Production www navigation > homepage loads with primary hero and demo section",
-      "status": "failed",
-      "durationMs": 16040,
+      "status": "passed",
+      "durationMs": 580,
       "file": "site/navigation.spec.js",
       "attachments": [],
-      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: /Information Paradox/i })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: /Information Paradox/i })\u001b[22m\n",
+      "error": "",
       "module": "unknown",
       "moduleLabel": "Unknown",
-      "testLayer": "ui",
-      "failureAnalysis": {
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      "failureReason": "Page or widget loaded too slowly for the automated check."
+      "testLayer": "ui"
     },
     {
       "title": "site/navigation.spec.js > [Site] Production www navigation > docs and playground entry pages load",
       "status": "passed",
-      "durationMs": 1632,
+      "durationMs": 543,
       "file": "site/navigation.spec.js",
       "attachments": [],
       "error": "",
@@ -268,7 +134,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /",
       "status": "passed",
-      "durationMs": 1398,
+      "durationMs": 620,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -279,7 +145,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /docs",
       "status": "passed",
-      "durationMs": 844,
+      "durationMs": 370,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -290,7 +156,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /about",
       "status": "passed",
-      "durationMs": 833,
+      "durationMs": 324,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -301,7 +167,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /pricing",
       "status": "passed",
-      "durationMs": 1701,
+      "durationMs": 560,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -312,7 +178,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /contact",
       "status": "passed",
-      "durationMs": 761,
+      "durationMs": 355,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -323,7 +189,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /playground",
       "status": "passed",
-      "durationMs": 1108,
+      "durationMs": 442,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -334,7 +200,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /blog",
       "status": "passed",
-      "durationMs": 2791,
+      "durationMs": 1903,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -345,7 +211,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /benchmarks-nf1g",
       "status": "passed",
-      "durationMs": 1894,
+      "durationMs": 352,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -356,7 +222,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /platform-t1g6",
       "status": "passed",
-      "durationMs": 1885,
+      "durationMs": 484,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -367,7 +233,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /speech-to-text-51m4",
       "status": "passed",
-      "durationMs": 1944,
+      "durationMs": 591,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -378,7 +244,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /text-to-speech-j016",
       "status": "passed",
-      "durationMs": 1883,
+      "durationMs": 621,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -389,7 +255,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /horizon-1e9y",
       "status": "passed",
-      "durationMs": 1887,
+      "durationMs": 404,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -400,7 +266,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /radiance-w3x3",
       "status": "passed",
-      "durationMs": 1839,
+      "durationMs": 452,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -411,7 +277,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /real-time-translation-cx2x",
       "status": "passed",
-      "durationMs": 1890,
+      "durationMs": 401,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -422,7 +288,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /resonance-27wg",
       "status": "passed",
-      "durationMs": 1907,
+      "durationMs": 557,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -433,7 +299,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /privacy-policy",
       "status": "passed",
-      "durationMs": 730,
+      "durationMs": 354,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -444,7 +310,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /terms-conditions",
       "status": "passed",
-      "durationMs": 1574,
+      "durationMs": 539,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -455,7 +321,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/e-commerce-a75v",
       "status": "passed",
-      "durationMs": 1877,
+      "durationMs": 565,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -466,7 +332,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/contact-centers-yjj0",
       "status": "passed",
-      "durationMs": 1814,
+      "durationMs": 385,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -477,7 +343,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/bfsi-wwe3",
       "status": "passed",
-      "durationMs": 3471,
+      "durationMs": 421,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -488,7 +354,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/healthcare-1har",
       "status": "passed",
-      "durationMs": 1856,
+      "durationMs": 394,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -499,7 +365,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/telecom-v7de",
       "status": "passed",
-      "durationMs": 1915,
+      "durationMs": 657,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -510,7 +376,7 @@
     {
       "title": "site/pages-smoke.spec.js > [Site] Key public pages > loads /solutions/enterprise-1ez1",
       "status": "passed",
-      "durationMs": 1885,
+      "durationMs": 577,
       "file": "site/pages-smoke.spec.js",
       "attachments": [],
       "error": "",
@@ -521,7 +387,7 @@
     {
       "title": "playground/auth-gate.spec.js > [Playground] Auth gate > signed-in user reaches playground console",
       "status": "passed",
-      "durationMs": 2301,
+      "durationMs": 1586,
       "file": "playground/auth-gate.spec.js",
       "attachments": [],
       "error": "",
@@ -532,7 +398,7 @@
     {
       "title": "playground/contact-feedback.spec.js > [Playground] Contact feedback > signed-in user can submit feedback to console API",
       "status": "passed",
-      "durationMs": 6488,
+      "durationMs": 2383,
       "file": "playground/contact-feedback.spec.js",
       "attachments": [],
       "error": "",
@@ -543,7 +409,7 @@
     {
       "title": "playground/horizon.spec.js > [Playground] Horizon (Listen) > indic variant is selectable",
       "status": "passed",
-      "durationMs": 5683,
+      "durationMs": 1781,
       "file": "playground/horizon.spec.js",
       "attachments": [],
       "error": "",
@@ -554,7 +420,7 @@
     {
       "title": "playground/horizon.spec.js > [Playground] Horizon (Listen) > codeswitch variant is selectable",
       "status": "passed",
-      "durationMs": 2181,
+      "durationMs": 1871,
       "file": "playground/horizon.spec.js",
       "attachments": [],
       "error": "",
@@ -565,7 +431,7 @@
     {
       "title": "playground/horizon.spec.js > [Playground] Horizon (Listen) > medical variant is selectable",
       "status": "passed",
-      "durationMs": 2197,
+      "durationMs": 2000,
       "file": "playground/horizon.spec.js",
       "attachments": [],
       "error": "",
@@ -576,7 +442,7 @@
     {
       "title": "playground/horizon.spec.js > [Playground] Horizon (Listen) > oriental variant is selectable",
       "status": "passed",
-      "durationMs": 2273,
+      "durationMs": 1816,
       "file": "playground/horizon.spec.js",
       "attachments": [],
       "error": "",
@@ -587,7 +453,7 @@
     {
       "title": "playground/horizon.spec.js > [Playground] Horizon (Listen) > universal variant is selectable",
       "status": "passed",
-      "durationMs": 2272,
+      "durationMs": 1770,
       "file": "playground/horizon.spec.js",
       "attachments": [],
       "error": "",
@@ -597,28 +463,19 @@
     },
     {
       "title": "playground/horizon.spec.js > [Playground] Horizon (Listen) > english language control is visible",
-      "status": "failed",
-      "durationMs": 32263,
+      "status": "passed",
+      "durationMs": 1654,
       "file": "playground/horizon.spec.js",
       "attachments": [],
-      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/^English$/i).first()\nExpected: visible\nTimeout: 30000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 30000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/^English$/i).first()\u001b[22m\n",
+      "error": "",
       "module": "unknown",
       "moduleLabel": "Unknown",
-      "testLayer": "ui",
-      "failureAnalysis": {
-        "category": "ui-timeout",
-        "label": "UI check timed out",
-        "reason": "Page or widget loaded too slowly for the automated check.",
-        "summary": "The page did not finish loading in time during the automated check. This may be slow loading or a test wait that is too short.",
-        "severity": "medium",
-        "apiPassed": null
-      },
-      "failureReason": "Page or widget loaded too slowly for the automated check."
+      "testLayer": "ui"
     },
     {
       "title": "playground/voice-products.spec.js > [Playground] Voice products > Speak (Radiance) workspace loads",
       "status": "passed",
-      "durationMs": 3659,
+      "durationMs": 1714,
       "file": "playground/voice-products.spec.js",
       "attachments": [],
       "error": "",
@@ -629,7 +486,7 @@
     {
       "title": "playground/voice-products.spec.js > [Playground] Voice products > Translate (Parallax) workspace loads",
       "status": "passed",
-      "durationMs": 3426,
+      "durationMs": 1777,
       "file": "playground/voice-products.spec.js",
       "attachments": [],
       "error": "",
@@ -640,7 +497,7 @@
     {
       "title": "playground/voice-products.spec.js > [Playground] Voice products > Voice agents (Resonance) route loads",
       "status": "passed",
-      "durationMs": 5993,
+      "durationMs": 3567,
       "file": "playground/voice-products.spec.js",
       "attachments": [],
       "error": "",
@@ -651,7 +508,7 @@
     {
       "title": "playground/voice-products.spec.js > [Playground] Voice products > API keys account page loads",
       "status": "passed",
-      "durationMs": 3657,
+      "durationMs": 1703,
       "file": "playground/voice-products.spec.js",
       "attachments": [],
       "error": "",
@@ -661,8 +518,8 @@
     },
     {
       "title": "api/contact-mail.api.spec.js > [API] Contact form mail delivery > send-mail accepts automation bypass (once per 24h)",
-      "status": "passed",
-      "durationMs": 7615,
+      "status": "skipped",
+      "durationMs": 17,
       "file": "api/contact-mail.api.spec.js",
       "attachments": [],
       "error": "",
@@ -673,7 +530,7 @@
     {
       "title": "api/resonance-daily.api.spec.js > [API] Resonance daily demo callback > morning run initiates demo callback (once per 24h)",
       "status": "skipped",
-      "durationMs": 5,
+      "durationMs": 2,
       "file": "api/resonance-daily.api.spec.js",
       "attachments": [],
       "error": "",
@@ -684,7 +541,7 @@
     {
       "title": "api/vak-be.api.spec.js > [API] VAK backend > token endpoint issues browser session",
       "status": "passed",
-      "durationMs": 521,
+      "durationMs": 319,
       "file": "api/vak-be.api.spec.js",
       "attachments": [],
       "error": "",
@@ -695,7 +552,7 @@
     {
       "title": "api/vak-be.api.spec.js > [API] VAK backend > translate endpoint returns hindi to english text",
       "status": "passed",
-      "durationMs": 1363,
+      "durationMs": 1072,
       "file": "api/vak-be.api.spec.js",
       "attachments": [],
       "error": "",
@@ -706,7 +563,7 @@
     {
       "title": "api/vak-be.api.spec.js > [API] VAK backend > translate endpoint supports bengali source",
       "status": "passed",
-      "durationMs": 634,
+      "durationMs": 1023,
       "file": "api/vak-be.api.spec.js",
       "attachments": [],
       "error": "",
@@ -717,7 +574,7 @@
     {
       "title": "api/vak-be.api.spec.js > [API] VAK backend > stt endpoint transcribes uploaded english audio",
       "status": "passed",
-      "durationMs": 3120,
+      "durationMs": 2694,
       "file": "api/vak-be.api.spec.js",
       "attachments": [],
       "error": "",
@@ -728,7 +585,7 @@
     {
       "title": "api/vak-be.api.spec.js > [API] VAK backend > tts endpoint returns audio for hindi voice",
       "status": "passed",
-      "durationMs": 1264,
+      "durationMs": 659,
       "file": "api/vak-be.api.spec.js",
       "attachments": [],
       "error": "",
@@ -739,7 +596,7 @@
     {
       "title": "api/vak-be.api.spec.js > [API] VAK backend > tts endpoint supports english voice selection",
       "status": "passed",
-      "durationMs": 1217,
+      "durationMs": 286,
       "file": "api/vak-be.api.spec.js",
       "attachments": [],
       "error": "",
@@ -750,7 +607,7 @@
     {
       "title": "api/vak-be.api.spec.js > [API] VAK backend > tts endpoint returns audio for translated output",
       "status": "passed",
-      "durationMs": 2062,
+      "durationMs": 1400,
       "file": "api/vak-be.api.spec.js",
       "attachments": [],
       "error": "",
